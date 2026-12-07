@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Software Requirements</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2ff;
+            color: #222;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            text-align: center;
+            padding: 45px 15px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        header p {
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #243b55;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 13px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background: #243b55;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        footer {
+            background: #141e30;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 26px;
+            }
+
+            .container {
+                padding: 12px;
+            }
+
+            .section {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Software Requirements</h1>
+    <p>Website Development Project</p>
+    <p>Learn | Develop | Create</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>1. Introduction</h2>
+        <p>
+            Software requirements are the programs and applications
+            needed to develop, design, test and run a website.
+            They help developers create websites efficiently.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>2. Software Requirements</h2>
+        <ul>
+            <li><b>Operating System:</b> Windows, Linux or macOS.</li>
+            <li><b>Web Browser:</b> Google Chrome, Firefox or Edge.</li>
+            <li><b>Code Editor:</b> Visual Studio Code or Notepad++.</li>
+            <li><b>HTML:</b> Used to create webpage structure.</li>
+            <li><b>CSS:</b> Used to design and style webpages.</li>
+            <li><b>JavaScript:</b> Used to add interactive features.</li>
+            <li><b>Git:</b> Used for version control.</li>
+            <li><b>GitHub:</b> Used to store and share code.</li>
+            <li><b>Database:</b> MySQL or MongoDB, if required.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>3. Software Details</h2>
+
+        <table>
+            <tr>
+                <th>Software</th>
+                <th>Purpose</th>
+            </tr>
+
+            <tr>
+                <td>Windows</td>
+                <td>Operating System</td>
+            </tr>
+
+            <tr>
+                <td>Google Chrome</td>
+                <td>Website Testing</td>
+            </tr>
+
+            <tr>
+                <td>Visual Studio Code</td>
+                <td>Writing and Editing Code</td>
+            </tr>
+
+            <tr>
+                <td>HTML</td>
+                <td>Webpage Structure</td>
+            </tr>
+
+            <tr>
+                <td>CSS</td>
+                <td>Webpage Design</td>
+            </tr>
+
+            <tr>
+                <td>JavaScript</td>
+                <td>Interactive Features</td>
+            </tr>
+
+            <tr>
+                <td>Git and GitHub</td>
+                <td>Version Control and Code Hosting</td>
+            </tr>
+
+            <tr>
+                <td>MySQL</td>
+                <td>Database Management (if required)</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>4. Advantages</h2>
+        <ul>
+            <li>Easy website development.</li>
+            <li>Better website design.</li>
+            <li>Easy testing and debugging.</li>
+            <li>Improved website performance.</li>
+            <li>Simple website maintenance.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>5. Conclusion</h2>
+        <p>
+            Software requirements play an important role in website
+            development. They help developers create, design, test
+            and maintain websites successfully.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Software Requirements | Student Project</p>
+    <p>Created using HTML and CSS</p>
+</footer>
+
+</body>
+</html>
